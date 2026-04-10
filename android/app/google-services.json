@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "92996199861",
+    "firebase_url": "https://realtimechatapp-ef5a5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "realtimechatapp-ef5a5",
+    "storage_bucket": "realtimechatapp-ef5a5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92996199861:android:b796eda52543116a2e25fc",
+        "android_client_info": {
+          "package_name": "com.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq_jdQsImjB1EAnK_bqJGfxxABzIXKQBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92996199861:android:1d7be96b9a4f12792e25fc",
+        "android_client_info": {
+          "package_name": "com.realtimechatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq_jdQsImjB1EAnK_bqJGfxxABzIXKQBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
